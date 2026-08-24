@@ -55,15 +55,11 @@ image-logger/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/image-logger.git
+1. git clone https://github.com/yourusername/image-logger.git
 cd image-logger
-
 2. Install Dependencies
-
 pip install -r requirements.txt
-
 3. Configure Environment Variables
-
 Create a .env file:
 
 # Discord Webhook
