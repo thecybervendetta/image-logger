@@ -2,3 +2,8 @@ fastapi
 uvicorn
 requests
 httpagentparser
+jinja2
+python-multipart
+python-dotenv
+# npm install @vercel/kv
+redis
