@@ -4,5 +4,21 @@
       "source": "/(.*)",
       "destination": "/api/main"
     }
+  ],
+  "builds": [
+    {
+      "src": "api/main.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/map",
+      "dest": "/api/main?path=map"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/api/main"
+    }
   ]
 }

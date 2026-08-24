@@ -2,3 +2,5 @@ fastapi
 uvicorn
 requests
 httpagentparser
+jinja2
+python-multipart
